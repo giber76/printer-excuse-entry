@@ -1,0 +1,1 @@
+It printed page one perfectly, just to prove it could, then died on page two.
